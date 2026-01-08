@@ -1,0 +1,68 @@
+.tabsRow {
+  display: flex;
+  gap: 16px;
+  padding: 10px;
+}
+
+.tabButton {
+  position: relative;
+  padding: 6px 8px;
+  background: none;
+  border: none;
+  color: #8b949e;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 6px;
+  align-items: center;
+}
+
+.tabIcon {
+  margin-right: 6px;
+}
+
+.tabButton:hover {
+  background: #21262d;
+}
+
+.tabButtonActive {
+  color: #f0f6fc;
+  font-weight: 600;
+}
+
+.tabButtonActive::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background-color: #f78166;
+}
+
+.tabContent {
+  margin-top: 4px;
+}
+
+.placeholderSection {
+  margin-bottom: 16px;
+}
+
+.sectionTitle {
+  margin: 0 0 8px;
+  font-size: 16px;
+  color: #e6edf3;
+}
+
+.placeholderText {
+  margin: 0;
+  font-size: 13px;
+  color: #8b949e;
+}
+
+@media (max-width: 768px) {
+  .tabsRow {
+    overflow-x: auto;
+  }
+}
+
+

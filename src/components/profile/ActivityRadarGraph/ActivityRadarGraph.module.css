@@ -1,0 +1,70 @@
+.wrapper {
+  position: relative;
+  border-radius: 10px;
+}
+
+.svg {
+  display: block;
+  margin: auto;
+}
+
+.axis {
+  stroke: #2ea043;
+  stroke-width: 1;
+  opacity: 0.5;
+}
+
+
+.polygon {
+  fill: rgba(46, 160, 67, 0.35);
+  stroke: #2ea043;
+  stroke-width: 2;
+}
+
+.point {
+  fill: #7ee787;
+  stroke: #0d1117;
+  stroke-width: 1.5;
+}
+
+.center {
+  fill: #7ee787;
+}
+
+.labelTop {
+  position: absolute;
+  top: 1px;
+  width: 100%;
+  text-align: center;
+  color: #c9d1d9;
+  font-size: 13px;
+}
+
+.labelRight {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: left;
+  color: #c9d1d9;
+  font-size: 13px;
+}
+
+.labelBottom {
+  position: absolute;
+  bottom: 1px;
+  width: 100%;
+  text-align: center;
+  color: #c9d1d9;
+  font-size: 13px;
+}
+
+.labelLeft {
+  position: absolute;
+  left: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: right;
+  color: #c9d1d9;
+  font-size: 13px;
+}

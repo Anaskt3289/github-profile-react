@@ -1,0 +1,116 @@
+.graphSection {
+  margin-top: 8px;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.title {
+  margin: 0;
+  font-size: 16px;
+  color: #e6edf3;
+}
+
+.graphWrapper {
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 12px;
+  flex: 1;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: #8b949e;
+  margin-top: 8px;
+}
+
+.legendBox {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: linear-gradient(135deg, #0e4429, #39d353);
+}
+
+.summaryText {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #8b949e;
+}
+
+.stateText {
+  font-size: 13px;
+  color: #8b949e;
+}
+
+.graphLayout {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.graphWrapper {
+  flex: 1;
+}
+
+.yearsPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.yearBtn {
+  background: none;
+  border: none;
+  color: #8b949e;
+  cursor: pointer;
+  font-size: 13px;
+  padding: 10px;
+  padding-left: 15px;
+  padding-right: 15px;
+  border-radius: 10px;
+}
+
+.yearBtn:hover {
+  background-color: #30363d9d;
+}
+
+.activeYear {
+  color: #f0f6fc;
+  font-weight: 600;
+  background-color: rgb(109, 109, 238);
+}
+
+
+.errorText {
+  font-size: 13px;
+  color: #f85149;
+}
+
+
+@media (max-width: 768px) {
+  .graphLayout {
+    flex-direction: column;
+  }
+
+  .yearsPanel {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 8px;
+  }
+
+  .yearBtn {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}

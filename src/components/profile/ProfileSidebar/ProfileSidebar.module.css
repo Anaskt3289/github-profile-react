@@ -1,0 +1,114 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.avatarWrapper {
+  width: 260px;
+  max-width: 100%;
+}
+
+.avatar {
+  border-radius: 50%;
+  border: 1px solid #30363d;
+}
+
+.identity {
+  margin-top: 12px;
+}
+
+.name {
+  margin: 0;
+  font-size: 24px;
+  color: #e6edf3;
+}
+
+.login {
+  color: #8b949e;
+  font-size: 20px;
+}
+
+.bio {
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+
+.editButton {
+  margin-top: 12px;
+  background-color: #21262d;
+  border-radius: 6px;
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.followButton:hover {
+  background-color: #30363d;
+}
+
+.meta {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #8b949e;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.metaLabel {
+  font-weight: 500;
+}
+
+.metaValue {
+  color: #c9d1d9;
+}
+
+.metaSeparator {
+  margin: 0 2px;
+}
+
+.metaIcon {
+  width: 16px;
+  font-weight: 800;
+  font-size: larger;
+}
+
+.stateText {
+  font-size: 13px;
+  color: #8b949e;
+}
+
+.errorText {
+  font-size: 13px;
+  color: hsl(3, 93%, 63%);
+}
+
+.metaRow {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .avatarWrapper {
+    width: 180px;
+  }
+
+  .name {
+    font-size: 20px;
+  }
+
+  .login {
+    font-size: 16px;
+  }
+}
+
+
